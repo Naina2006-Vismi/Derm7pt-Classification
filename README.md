@@ -90,5 +90,4 @@ See `segmentation_metrics.csv` for detailed performance metrics on the validatio
 
 ---
 
-**Author**: Applied Computer Vision Student  
-**Last Updated**: May 2026
+**Author**: N. Naina Vismi  
